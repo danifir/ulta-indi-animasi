@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Slide Pink Animasi</title>
+  <link rel="stylesheet" href="css/css/styles.css" />
+</head>
+<body>
+  <audio id="bgMusic" loop autoplay>
+    <source src="bg.mp3" type="audio/mpeg" />
+  </audio>
+
+  <div class="slide-container">
+    <iframe id="slideFrame" src="slides/slide1.html"></iframe>
+  </div>
+
+  <!-- Tombol Panah di Tengah -->
+  <button class="nav-btn left" onclick="changeSlide(-1)">‹</button>
+  <button class="nav-btn right" onclick="changeSlide(1)">›</button>
+
+  <script src="JS/js/script.js"></script>
+</body>
+</html>
